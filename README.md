@@ -1,4 +1,4 @@
-Ashfall Road
+# Ashfall Road
 Ashfall Road is a browser-based, branching text RPG. Choose a character, equip gear, explore dangerous roads, fight monsters, trade in towns, and pursue multiple endings.
 
 Play
