@@ -43,10 +43,7 @@ Chrome and Edge can optionally export saves directly into a `SAVES` directory.
 
 ## Archived Versions
 
-Previous releases are preserved under `VERSIONS/`:
-
-- `VERSIONS/Ashfall Road v1.1.0/`
-- `VERSIONS/Ashfall Road v1.5.1/`
+Previous releases are preserved under `VERSIONS/`. Frequently check for new versions.
 
 ## License
 
