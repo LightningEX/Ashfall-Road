@@ -43,7 +43,7 @@ Chrome and Edge can optionally export saves directly into a `SAVES` directory.
 
 ## Archived Versions
 
-Previous releases are preserved under `VERSIONS/`. Frequently check for new versions.
+Releases are preserved under `VERSIONS/`. Frequently check for new versions.
 
 ## License
 
